@@ -16,7 +16,7 @@ Outside of research, I love getting my hands into hardware in general. I'm the k
 
 ## Publications
 
-- S.B. Yüksel and D. Aksaray, "Specification-Aware Distribution Shaping for Robotics Foundation Models," under review at IROS, 2026. [[Paper]](https://arxiv.org/abs/2603.17969) [[Code]](https://github.com/Berayksl/Robotics-Foundational-Models)
+- S.B. Yüksel and D. Aksaray, "Specification-Aware Distribution Shaping for Robotics Foundation Models,". [[Paper]](https://arxiv.org/abs/2603.17969) [[Code]](https://github.com/Berayksl/Robotics-Foundational-Models)
 - S.B. Yüksel, A.T. Buyukkocak, and D. Aksaray, "Shielded Reinforcement Learning Under Dynamic Temporal Logic Constraints," American Control Conference (ACC), 2026. [[Paper]](https://ieeexplore.ieee.org/document/11616358)
 - S.B. Yüksel, A. Taheri, Y. Yazıcıoğlu, and D. Aksaray, "Robust Temporal Logic Planning Under Contingency Constraints," International Conference on Automation Science and Engineering (CASE), 2025. [[Paper]](https://ieeexplore.ieee.org/abstract/document/11163815) [[Code]](https://github.com/Berayksl/MAVSDK-Drone-Codes)
 - X. Lin, S.B. Yüksel, Y. Yazıcıoğlu, and D. Aksaray, "Probabilistic Satisfaction of Temporal Logic Constraints in Reinforcement Learning via Adaptive Policy-Switching," Learning for Dynamics & Control (L4DC), 2025. [[Paper]](https://arxiv.org/abs/2410.08022)
