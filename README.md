@@ -1,6 +1,7 @@
-# Hi there, I'm Bera!
+# Hello there! 
+<sub>*(yes, that Obi-Wan "hello there")*</sub>
 
-I'm a Ph.D. candidate in Computer Engineering at Northeastern University, where I study how to make autonomous systems reliable and trustworthy in complex, uncertain environments, not just systems that perform well on average, but ones whose behavior actually holds up when conditions get messy and unpredictable.
+I'm Bera, a Ph.D. candidate in Computer Engineering at Northeastern University, where I study how to make autonomous systems reliable and trustworthy in complex, uncertain environments, not just systems that perform well on average, but ones whose behavior actually holds up when conditions get messy and unpredictable.
 
 My research sits at the intersection of formal methods, reinforcement learning, and robotics. I'm especially interested in how temporal logic specifications and probabilistic guarantees can be combined with learning-based control, so an agent's behavior comes with real safety, robustness, and performance guarantees, rather than just hoping good behavior emerges from training. The goal is to keep the flexibility and adaptability that makes learning-based approaches powerful, while still getting robots to execute complex, structured tasks with guarantees you can actually trust.
 
