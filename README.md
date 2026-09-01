@@ -1,5 +1,5 @@
-# Hello there! 
-<sub>*(yes, that Obi-Wan "hello there")*</sub>
+### Hello there!
+*(yes, that Obi-Wan "hello there")*
 
 I'm Bera, a Ph.D. candidate in Computer Engineering at Northeastern University, where I study how to make autonomous systems reliable and trustworthy in complex, uncertain environments, not just systems that perform well on average, but ones whose behavior actually holds up when conditions get messy and unpredictable.
 
@@ -32,4 +32,3 @@ I'm always happy to talk research, collaborations, or robotics in general, so fe
 - [LinkedIn](https://www.linkedin.com/in/sadık-bera-y/)
 - [Google Scholar](https://scholar.google.com/citations?user=Y1LTokkAAAAJ&hl=en)
 - [Personal Website](https://berayksl.github.io/)
-
